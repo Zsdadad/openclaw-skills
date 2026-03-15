@@ -21,6 +21,11 @@ OpenClaw 技能集合，包含实用的 AI Agent 技能。
 - 工作汇报材料
 - 领导讲话稿
 
+**安装**：
+```bash
+npx clawhub install official-writing
+```
+
 [查看详情](./official-writing/SKILL.md)
 
 ---
@@ -45,6 +50,11 @@ OpenClaw 技能集合，包含实用的 AI Agent 技能。
 - Gantt 甘特图
 - Pie 饼图
 
+**安装**：
+```bash
+npx clawhub install diagram-tools
+```
+
 [查看详情](./diagram-tools/SKILL.md)
 
 ---
@@ -53,8 +63,13 @@ OpenClaw 技能集合，包含实用的 AI Agent 技能。
 
 ### 安装技能
 ```bash
+# 从 ClawHub 安装
 npx clawhub install official-writing
 npx clawhub install diagram-tools
+
+# 或从本地安装
+npx clawhub install ./official-writing
+npx clawhub install ./diagram-tools
 ```
 
 ### 使用方法
@@ -62,7 +77,13 @@ npx clawhub install diagram-tools
 1. **公文写作**：参考 `official-writing/SKILL.md` 中的格式规范
 2. **图表生成**：使用 Mermaid 语法或 Graphviz
 
----
+## 文件说明
+
+| 文件 | 说明 |
+|------|------|
+| `*.skill` | 技能安装包，可直接分发 |
+| `SKILL.md` | 技能说明文档 |
+| `README.md` | 集合说明 |
 
 ## 更多技能
 
